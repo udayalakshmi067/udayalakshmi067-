@@ -1,27 +1,27 @@
 # udayalakshmi067-
 My Developer and Cybersecurity Portfolio
-# Hi, I'm Udayalakshmi! 
+# Hi, I'm Udayalakshmi pinnamaneni! 
 
 ### Final-Year Information Technology Student
 
-I'm passionate about Software Engineering, Full Stack Java Development and Cybersecurity.
+I'm passionate about Cybersecurity ,Software Engineering and Full Stack Java Development .
 
 I enjoy building practical applications, solving programming problems and exploring security technologies.
 
 ## 💻 Technical Skills
 
 - **Programming:** Java, Python
-- **Frontend:** HTML, CSS, JavaScript, React
-- **Backend:** Spring Boot, JDBC
+- **Frontend:** HTML, CSS, JavaScript basics
+- **Backend:** Spring Boot basics
 - **Database:** MySQL
 - **Cybersecurity:** Wazuh SIEM, Linux, Networking, Threat Detection, Log Analysis
-- **Tools:** Git, GitHub, VS Code, Postman
+- **Tools:** Git, GitHub, VS Code 
 
 ## 🚀 My Projects
 
 ### Software Development
 - **SkillBridge:** Student skill exchange platform.
-- **TECHJOURNEY:** Academic project.
+- **TECHSPARK:** Academic project.
 
 ### Cybersecurity Projects
 
@@ -41,14 +41,12 @@ I enjoy building practical applications, solving programming problems and explor
 
 - Software Engineer
 - Java Developer
-- Full Stack Java Developer
 - SOC Analyst L1
 - Cybersecurity Intern
 
 ## 📫 Connect With Me
 
 - GitHub: [udayalakshmi067](https://github.com/udayalakshmi067)
-- LinkedIn: Add your LinkedIn profile URL.
 
 ---
 
