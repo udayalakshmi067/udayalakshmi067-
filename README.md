@@ -47,7 +47,7 @@ I enjoy building practical applications, solving programming problems and explor
 ## 📫 Connect With Me
 
 - GitHub: [udayalakshmi067](https://github.com/udayalakshmi067)
-
+- LinkedIn: https://www.linkedin.com/in/udayalakshmipinnamenanii/
 ---
 
 ⭐ Always learning, building and improving!
