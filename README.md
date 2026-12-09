@@ -40,7 +40,6 @@ I enjoy building practical applications, solving programming problems and explor
 ## 🎯 Career Interests
 
 - Software Engineer
-- Java Developer
 - SOC Analyst L1
 - Cybersecurity Intern
 
