@@ -21,7 +21,7 @@ I enjoy building practical applications, solving programming problems and explor
 
 ### Software Development
 - **SkillBridge:** Student skill exchange platform.
-- **TECHSPARK:** Academic project.
+- **TECHSPARK:** Social Project Sharing Platform.
 
 ### Cybersecurity Projects
 
